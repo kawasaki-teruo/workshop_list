@@ -1,5 +1,5 @@
-Sign in
 Builder Center
+Sign in
 AWS Builder Center
 Build
 Workshops
@@ -21,6 +21,52 @@ Duration
 All durations
 Access
 All access types
+Amplify Workshop
+The Amplify Gen 2 Workshop provides developers with a hands-on experience in the code-first Amplify developer ecosystem. Participants will deploy a serverless backend using AppSync, DynamoDB, and Cognito along with a React client frontend via a CI/CD pipeline built in Amplify. Participants will learn to build with new AWS Amplify CDK constructs, scripts, Amplify Hosting, and libraries. Participants also explore related app dev topics such as authentication, data modelling, and UI development.
+Amazon Cognito
+AWS Amplify
+AWS AppSync
+English
+2 hours
+300 - Advanced
+Agentic Transformation Workshop
+Go from "where should we use agents?" to a deployed agentic use case using AWS Transform end-to-end. Discover business processes with EventStorming, identify where agents add value with Cognitive Complexity Analysis, run Agentic Readiness and Modernization analyses, build a prioritized roadmap, and execute an automated transformation — all with first-party AWS tooling including the atx CLI and Kiro CLI.
+AWS Transform Custom
+AWS Transform
+Kiro
+English, español, português
+3 hours
+300 - Advanced
+PostgreSQL Fundamentals for Developers
+This workshops helps developer to gain essential skillset of Aurora PostgreSQL to develop their application. This module covers following topics: Connect to your PostgreSQL Database Secure your Database Create your schema objects Advanced developer capabilities Backup your database Monitor database performance using Performance Insights Optimize your queries
+Amazon Aurora
+Databases
+English
+8 hours
+200 - Intermediate
+Agentic AI-Powered anomaly detection: Spotting anomalies in real-time
+This hands-on workshop demonstrates how to implement real-time data processing using AWS data streaming services, combining Apache Kafka (MSK), Apache Flink (MSF), and Amazon Bedrock for Agentic AI integration.
+Amazon Bedrock
+Amazon Managed Streaming for Apache Kafka (Amazon MSK)
+Amazon Kinesis Data Analytics
+English, 한국어
+2 hours
+400 - Expert
+Amazon Aurora PostgreSQL Workshop
+A curated set of hands-on workshop labs designed to enhance your understanding of Amazon Aurora PostgreSQL features and advanced capabilities.
+Amazon Aurora
+Databases
+English
+8 hours
+400 - Expert
+Amazon Quick for Research
+Amazon Quick workshop targeting research use-cases covering all the core capabilities.
+Amazon Quick Suite
+Amazon QuickSight
+Business Applications
+English
+4 hours
+200 - Intermediate
 Add Web Search to Your AI Agents on AWS
 Learn how to add real-time web search capabilities to AI agents and applications on AWS. Explore two paths: a managed MCP connector via AgentCore Gateway (works with any model) and the Bedrock built-in web search tool. Build agents using Strands SDK, LangChain, or raw tool-calling, and integrate with developer tools like Claude Code and Codex.
 Amazon Bedrock AgentCore
@@ -29,36 +75,20 @@ Machine Learning (ML/AI)
 English
 4 hours
 300 - Advanced
-Kiro Crew: The Autonomous Developer Workflow
-Kiro Crew is an open-source AI agent workspace that runs on your own hardware and keeps working between conversations. In this hands-on workshop you'll learn its workflow engine, define and teach your own agents, and compose a team of specialized agents. You'll give them persistent knowledge and memory, then schedule jobs that run overnight and brief you before your day starts. You leave with a working Kiro Crew setup you'll actually use for daily development.
-Kiro
-Builder Experience
-Open Source Software (OSS)
-English
-3 hours
+AWS Marketplace Seller Workshop
+This workshop guides sellers through onboarding to AWS Marketplace, listing and integrating each product type, and working with the Marketplace APIs. It also includes end-to-end listing labs for common seller use cases.
+Amazon Elastic Compute Cloud (Amazon EC2)
+Amazon Elastic Kubernetes Service (Amazon EKS)
+AWS Marketplace
+English, 한국어, 日本語
+8 hours
 300 - Advanced
-Aurora DSQL Workshop
-Amazon Aurora DSQL is a serverless distributed SQL database with virtually unlimited scale, the highest availability, and zero infrastructure management. In this workshop, we will dive deep into how DSQL works, how it is different from traditional relational databases, and how you can leverage its design and features to help grow your application.
-Amazon Aurora
-Databases
-English, 日本語
-4 hours
-400 - Expert
 AWS Transform for SQL Server
 AWS Transform for SQL Server Modernization - Offline Source migrating SQL Server to Amazon Aurora PostgreSQL
 AWS Transform
 Databases
 English
 2 hours
-300 - Advanced
-Free AWS environment available
-Request free sandbox environment
-Getting started with AgentCore (Official Workshop)
-Getting started on AgentCore: Let's build an end-to-end use case using Amazon Bedrock AgentCore. The Getting started with Agentcore workshop will be available with AgentCore CLI v1 on Nov 23rd/24th.
-Amazon Bedrock AgentCore
-Generative AI
-English, 日本語, 简体中文, 繁體中文
-3 hours
 300 - Advanced
 Amazon ECS Workshop
 An ECS Workshop provides an end-to-end application development and deployment experience to demonstrate features of Amazon ECS, using real-world services from an application development perspective in order to educate users about the features of Amazon ECS such as scaling, networking, observability, security and automation.
@@ -68,38 +98,6 @@ AWS Fargate
 English, español, português, 日本語, 한국어
 4 hours
 200 - Intermediate
-Running Efficient Kubernetes Clusters on Amazon EC2 with EKS, Karpenter, EC2 Spot, and Graviton
-Learn how to provision, manage, and maintain your efficient Kubernetes clusters with Amazon EKS at any scale using EC2 Spot, Graviton, and Karpenter using EKS Auto Mode. Karpenter is a node lifecycle management solution used to scale your EKS Cluster. It observes incoming pods and launches the right instances for the situation. Instance selection decisions are intent based and driven by the specification of incoming pods, including resource requests and scheduling constraints.
-Amazon EC2 Spot
-Amazon Elastic Compute Cloud (Amazon EC2)
-Amazon Elastic Kubernetes Service (Amazon EKS)
-English
-4 hours
-300 - Advanced
-Free .NET apps from Windows licensing with AI-powered portability using AWS Transform and Kiro
-In this workshop, gain hands-on experience modernizing a .NET Framework application to cross-platform .NET. Use AWS Transform for .NET a modernization service powered by agentic AI that significantly reduces the time to migrate applications from Windows Server to Linux. Then leverage an AI-powered IDE, to identify and fix any residual gaps, giving you full confidence in your modernized application. Together, these tools create a powerful end-to-end modernization accelerators.
-AWS Transform
-Kiro
-Microsoft
-English, português, español
-2 hours
-400 - Expert
-Kiro Express
-Discover Kiro, your IDE build from the ground-up to seamlessly integrate AI agents into the development workflow. Explore how to use Kiro as your intelligent partner - helping to understand complex codebases, crystalize detailed requirements, and deliver quality solutions at unprecedented speed. You will iterate with Kiro to finalize your detailed design, before using Kiro to orchestrate AI agents and implement a fully working solution
-Kiro
-Builder Experience
-Generative AI
-English, 日本語, français
-1 hours
-200 - Intermediate
-Advanced Development with Kiro CLI
-This workshop is a follow-on training session to the introductory Q-Words session that dives into more advanced topics around context management, profile management, and model context protocol (MCP) servers. Participants should have a good understanding of Kiro CLI / Q Developer and have the CLI and IDE installed. They will walk away from this training with a better understanding how to use Kiro CLI on larger enterprise grade applications both greenfield and brownfield.
-Amazon Q Developer
-Kiro
-Builder Experience
-English, 한국어, 日本語
-4 hours
-300 - Advanced
 Load 199 more
 Foundational workshops
 IAM Core Workshop (Formerly: IAM Immersion Day)
@@ -108,26 +106,25 @@ Security, Identity, and Compliance
 English, 한국어, 日本語
 6 hours
 100 - Foundational
+Getting started with Quick Automate
+Amazon Quick Suite
+Generative AI
+English
+2 hours
+100 - Foundational
+Foundational Security, Identity, and Governance Workshop
+AWS Control Tower
+AWS Identity & Access Management (IAM)
+AWS Security Hub
+English
+8 hours
+100 - Foundational
 Storytelling based AI-powered insights and automation using AWS Quick
 Amazon Quick Suite
 Analytics
 Generative AI
 English, 한국어
 3 hours
-100 - Foundational
-Building AI Agents with Strands SDK: From Simple Loops to Multi-Agent Swarms
-Amazon Bedrock AgentCore
-Amazon Bedrock
-Machine Learning (ML/AI)
-English, español, português
-2 hours
-100 - Foundational
-AWS 101 - NoSQL Databases
-Amazon DynamoDB
-Amazon DocumentDB (with MongoDB compatibility)
-Amazon ElastiCache
-English
-2 hours
 100 - Foundational
 AWS CloudFormation Workshop
 AWS CloudFormation
