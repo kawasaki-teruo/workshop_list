@@ -6,7 +6,7 @@ Workshops
 Workshops
 Accelerate your AWS journey through hands-on workshops crafted by AWS experts to gain practical experience and solve real business challenges.
 How it works
-Find workshops (209)
+Find workshops (0)
 Sort by
 Newest
 Level
@@ -21,118 +21,8 @@ Duration
 All durations
 Access
 All access types
-Amplify Workshop
-The Amplify Gen 2 Workshop provides developers with a hands-on experience in the code-first Amplify developer ecosystem. Participants will deploy a serverless backend using AppSync, DynamoDB, and Cognito along with a React client frontend via a CI/CD pipeline built in Amplify. Participants will learn to build with new AWS Amplify CDK constructs, scripts, Amplify Hosting, and libraries. Participants also explore related app dev topics such as authentication, data modelling, and UI development.
-Amazon Cognito
-AWS Amplify
-AWS AppSync
-English
-2 hours
-300 - Advanced
-Agentic Transformation Workshop
-Go from "where should we use agents?" to a deployed agentic use case using AWS Transform end-to-end. Discover business processes with EventStorming, identify where agents add value with Cognitive Complexity Analysis, run Agentic Readiness and Modernization analyses, build a prioritized roadmap, and execute an automated transformation — all with first-party AWS tooling including the atx CLI and Kiro CLI.
-AWS Transform Custom
-AWS Transform
-Kiro
-English, español, português
-3 hours
-300 - Advanced
-PostgreSQL Fundamentals for Developers
-This workshops helps developer to gain essential skillset of Aurora PostgreSQL to develop their application. This module covers following topics: Connect to your PostgreSQL Database Secure your Database Create your schema objects Advanced developer capabilities Backup your database Monitor database performance using Performance Insights Optimize your queries
-Amazon Aurora
-Databases
-English
-8 hours
-200 - Intermediate
-Agentic AI-Powered anomaly detection: Spotting anomalies in real-time
-This hands-on workshop demonstrates how to implement real-time data processing using AWS data streaming services, combining Apache Kafka (MSK), Apache Flink (MSF), and Amazon Bedrock for Agentic AI integration.
-Amazon Bedrock
-Amazon Managed Streaming for Apache Kafka (Amazon MSK)
-Amazon Kinesis Data Analytics
-English, 한국어
-2 hours
-400 - Expert
-Amazon Aurora PostgreSQL Workshop
-A curated set of hands-on workshop labs designed to enhance your understanding of Amazon Aurora PostgreSQL features and advanced capabilities.
-Amazon Aurora
-Databases
-English
-8 hours
-400 - Expert
-Amazon Quick for Research
-Amazon Quick workshop targeting research use-cases covering all the core capabilities.
-Amazon Quick Suite
-Amazon QuickSight
-Business Applications
-English
-4 hours
-200 - Intermediate
-Add Web Search to Your AI Agents on AWS
-Learn how to add real-time web search capabilities to AI agents and applications on AWS. Explore two paths: a managed MCP connector via AgentCore Gateway (works with any model) and the Bedrock built-in web search tool. Build agents using Strands SDK, LangChain, or raw tool-calling, and integrate with developer tools like Claude Code and Codex.
-Amazon Bedrock AgentCore
-Amazon Bedrock
-Machine Learning (ML/AI)
-English
-4 hours
-300 - Advanced
-AWS Marketplace Seller Workshop
-This workshop guides sellers through onboarding to AWS Marketplace, listing and integrating each product type, and working with the Marketplace APIs. It also includes end-to-end listing labs for common seller use cases.
-Amazon Elastic Compute Cloud (Amazon EC2)
-Amazon Elastic Kubernetes Service (Amazon EKS)
-AWS Marketplace
-English, 한국어, 日本語
-8 hours
-300 - Advanced
-AWS Transform for SQL Server
-AWS Transform for SQL Server Modernization - Offline Source migrating SQL Server to Amazon Aurora PostgreSQL
-AWS Transform
-Databases
-English
-2 hours
-300 - Advanced
-Amazon ECS Workshop
-An ECS Workshop provides an end-to-end application development and deployment experience to demonstrate features of Amazon ECS, using real-world services from an application development perspective in order to educate users about the features of Amazon ECS such as scaling, networking, observability, security and automation.
-Amazon Elastic Container Service (Amazon ECS)
-AWS Auto Scaling
-AWS Fargate
-English, español, português, 日本語, 한국어
-4 hours
-200 - Intermediate
-Load 199 more
-Foundational workshops
-IAM Core Workshop (Formerly: IAM Immersion Day)
-AWS Identity & Access Management (IAM)
-Security, Identity, and Compliance
-English, 한국어, 日本語
-6 hours
-100 - Foundational
-Getting started with Quick Automate
-Amazon Quick Suite
-Generative AI
-English
-2 hours
-100 - Foundational
-Foundational Security, Identity, and Governance Workshop
-AWS Control Tower
-AWS Identity & Access Management (IAM)
-AWS Security Hub
-English
-8 hours
-100 - Foundational
-Storytelling based AI-powered insights and automation using AWS Quick
-Amazon Quick Suite
-Analytics
-Generative AI
-English, 한국어
-3 hours
-100 - Foundational
-AWS CloudFormation Workshop
-AWS CloudFormation
-Management & Governance
-Builder Experience
-English, 日本語
-8 hours
-100 - Foundational
+No results found.
+Clear filter
 Start
 FAQs
 Support
