@@ -6,7 +6,7 @@ Workshops
 Workshops
 Accelerate your AWS journey through hands-on workshops crafted by AWS experts to gain practical experience and solve real business challenges.
 How it works
-Find workshops (0)
+Find workshops (209)
 Sort by
 Newest
 Level
@@ -21,8 +21,126 @@ Duration
 All durations
 Access
 All access types
-No results found.
-Clear filter
+AI for ECS Ops
+Accelerate your cloud development journey with this hands-on builder session demonstrating how to leverage Model Context Protocol (MCP) servers, Kiro CLI, and AI assistance on AWS. Participate live as we showcase how AI can dramatically speed up your PoC development, MVP creation, production infrastructure deployment, and migration of existing workloads using Amazon ECS.
+Amazon Elastic Container Registry (Amazon ECR)
+Amazon Elastic Container Service (Amazon ECS)
+Kiro
+English
+2 hours
+300 - Advanced
+Free AWS environment available
+Request free sandbox environment
+AWS Quick for Energy & Utilities
+Step into the role of a Energy Operations Director and learn AWS Quick hands-on. Through progressive modules, you'll use AI-powered chat, Spaces, autonomous research, workflow automation, custom agents, and analytics to solve real renewable energy operations challenges, from wind turbine maintenance to solar performance and regulatory compliance. No ML expertise required. Available as an AWS event or self-paced.
+Amazon Quick Suite
+Business Applications
+Energy
+English
+3 hours
+200 - Intermediate
+CI/CD on AWS Workshop
+CI/CD workshop to offer prescriptive guidance on how to build automation pipelines for * Continuous Integration * Continuous Deployment * Continuous Delivery
+AWS Cloud Development Kit (AWS CDK)
+AWS CodePipeline
+AWS CodeCommit
+English, 日本語
+4 hours
+300 - Advanced
+Generative AI on EKS using NVIDIA GPU
+In this workshop, learn how to get started with Large Language Model (LLM) applications and inference on Amazon EKS. Discover how to deploy and manage production-grade LLM workloads. Through hands-on labs, you'll explore how to leverage Amazon EKS along with AWS services and open-source tools to create robust LLM solutions. The workshop environment provides all the necessary infrastructure and tools, allowing you to focus on learning and implementation.
+Amazon Elastic Kubernetes Service (Amazon EKS)
+Containers
+Generative AI
+English, português, 한국어, 日本語
+2 hours
+400 - Expert
+Free AWS environment available
+Request free sandbox environment
+Once Upon Agentic AI: A Developer's Epic Journey
+Welcome, brave adventurer, to the ultimate Strands framework quest! This comprehensive workshop will transform you from a coding apprentice into a master of AI agent orchestration. Through five epic chapters, you'll learn to create, equip, and command digital companions that can think, act, and collaborate like a legendary adventuring party.
+Amazon Bedrock AgentCore
+Amazon Bedrock
+AWS Tools and SDKs
+English, français, Deutsch, 한국어
+3 hours
+300 - Advanced
+Build an agentic AI system on Amazon EKS with CPU-only inference
+Build an agentic AI system on Amazon EKS Auto Mode that serves every model on CPU: a fine-tuned intent router and embedding model (ONNX, trained on CPU), a cross-encoder re-ranker, and a quantized generative analyst on llama.cpp grounded by RAG from OpenSearch. Amazon Bedrock generates synthetic training data, judges answers with a faithfulness gate, and handles edge cases small models cannot. A control test puts a frontier LLM in the same seat so you know if the small model is good enough.
+Amazon Bedrock
+Amazon Elastic Compute Cloud (Amazon EC2)
+Amazon Elastic Kubernetes Service (Amazon EKS)
+English
+3 hours
+300 - Advanced
+Amazon ECS Workshop
+An ECS Workshop provides an end-to-end application development and deployment experience to demonstrate features of Amazon ECS, using real-world services from an application development perspective in order to educate users about the features of Amazon ECS such as scaling, networking, observability, security and automation.
+Amazon Elastic Container Service (Amazon ECS)
+AWS Auto Scaling
+AWS Fargate
+English, español, português, 日本語, 한국어
+4 hours
+200 - Intermediate
+Agentic AI-Powered anomaly detection: Spotting anomalies in real-time
+This hands-on workshop demonstrates how to implement real-time data processing using AWS data streaming services, combining Apache Kafka (MSK), Apache Flink (MSF), and Amazon Bedrock for Agentic AI integration.
+Amazon Bedrock
+Amazon Managed Streaming for Apache Kafka (Amazon MSK)
+Amazon Kinesis Data Analytics
+English, 한국어
+2 hours
+400 - Expert
+Building event-driven architectures on AWS
+In this workshop we’ll cover the basics of event-driven design, using examples that involve Amazon EventBridge, Amazon SNS, Amazon SQS, AWS Lambda and more. You will learn how to choose the right AWS service for the job, as well as how to optimize for both cost and performance. Through hands on practice, this workshop will give you the skills bring event-driven design patterns into your own applications.
+Amazon EventBridge
+Amazon Simple Notification Service (Amazon SNS)
+AWS Lambda
+English, 한국어, 日本語
+4 hours
+300 - Advanced
+Amplify Workshop
+The Amplify Gen 2 Workshop provides developers with a hands-on experience in the code-first Amplify developer ecosystem. Participants will deploy a serverless backend using AppSync, DynamoDB, and Cognito along with a React client frontend via a CI/CD pipeline built in Amplify. Participants will learn to build with new AWS Amplify CDK constructs, scripts, Amplify Hosting, and libraries. Participants also explore related app dev topics such as authentication, data modelling, and UI development.
+Amazon Cognito
+AWS Amplify
+AWS AppSync
+English
+2 hours
+300 - Advanced
+Load 199 more
+Foundational workshops
+Foundational Security, Identity, and Governance Workshop
+AWS Control Tower
+AWS Identity & Access Management (IAM)
+AWS Security Hub
+English
+8 hours
+100 - Foundational
+Getting started with Quick Automate
+Amazon Quick Suite
+Generative AI
+English
+2 hours
+100 - Foundational
+AWS CloudFormation Workshop
+AWS CloudFormation
+Management & Governance
+Builder Experience
+English, 日本語
+8 hours
+100 - Foundational
+Container Foundations on AWS
+Amazon Elastic Container Registry (Amazon ECR)
+Amazon Elastic Container Service (Amazon ECS)
+Amazon Elastic Kubernetes Service (Amazon EKS)
+English
+2 hours
+100 - Foundational
+AWS 101 - NoSQL Databases
+Amazon DynamoDB
+Amazon DocumentDB (with MongoDB compatibility)
+Amazon ElastiCache
+English
+2 hours
+100 - Foundational
 Start
 FAQs
 Support
