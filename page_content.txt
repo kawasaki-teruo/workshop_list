@@ -21,6 +21,29 @@ Duration
 All durations
 Access
 All access types
+Dive Deep into AWS Ops Agent (formerly DevOps Agent)
+Learn how AWS Ops Agent resolves and proactively prevents incidents, continuously improving reliability/performance of your application. Reduce MTTR, automate root cause analysis, and implement proactive improvements to AWS infrastructure and observability. Features modular format allowing participants to choose relevant modules for their specific needs. To fix transient deployment failures: Login with ops role →CloudFormation →Update workshop-team-stack →Wait 30min →Revalidate deployment.
+AWS DevOps Agent
+Cloud Operations
+English
+3 hours
+300 - Advanced
+AWS Transform for VMware Migrations
+In this workshop, you will gain hands-on experience with AWS Transform capabilities to perform Assessment and Discovery of your on-premises environment and create a Total Cost of Ownership (TCO) analysis to build a compelling business case for cloud adoption. You will also learn how to quickly migrate applications running on VMware environments to AWS — leveraging the power of Agentic AI tools, note this workshop does not support self-paced, only AWS-lead events by using Workshop Studio.
+Amazon Elastic Compute Cloud (Amazon EC2)
+AWS Application Migration Service
+AWS Transform
+English
+3 hours
+300 - Advanced
+AWS Quick Administration Workshop
+Welcome to the AWS Quick Administration Workshop. This hands-on workshop guides you through building a well-governed, enterprise-ready AWS Quick deployment using practical business scenarios.
+Amazon Quick Suite
+Business Applications
+Generative AI
+English, 한국어, 简体中文
+8 hours
+400 - Expert
 Add Web Search to Your AI Agents on AWS
 Learn how to add web search to AI agents and applications on AWS, with retrieval that stays inside AWS. Compare three paths: the AgentCore Gateway Web Search and Web Answer connectors (over MCP), the Bedrock built-in web search tool, and the AgentCore Web Search API called directly from your code. Build agents with the Strands Agents SDK, LangChain or raw tool calling, connect Claude Code and Codex, and apply advanced techniques that keep agentic search accurate, cited and within budget.
 Amazon Bedrock AgentCore
@@ -61,14 +84,6 @@ Kiro
 English
 2 hours
 300 - Advanced
-AWS Quick Administration Workshop
-Welcome to the AWS Quick Administration Workshop. This hands-on workshop guides you through building a well-governed, enterprise-ready AWS Quick deployment using practical business scenarios.
-Amazon Quick Suite
-Business Applications
-Generative AI
-English, 한국어, 简体中文
-8 hours
-400 - Expert
 Aurora MySQL Deep Dive Workshop
 This workshop covers all essential concepts required to appropriately set up your databases on Aurora MySQL. Some of the important sessions include testing Aurora Failovers, RDS Proxy, Deep dive into Aurora monitoring and setting up disaster recovery with Aurora Global Databases. This workshop was previously named Aurora MySQL Immersion Day.
 Amazon Aurora
@@ -87,36 +102,20 @@ Energy
 English
 3 hours
 200 - Intermediate
-CI/CD on AWS Workshop
-CI/CD workshop to offer prescriptive guidance on how to build automation pipelines for * Continuous Integration * Continuous Deployment * Continuous Delivery
-AWS Cloud Development Kit (AWS CDK)
-AWS CodePipeline
-AWS CodeCommit
-English, 日本語
-4 hours
-300 - Advanced
-Generative AI on EKS using NVIDIA GPU
-In this workshop, learn how to get started with Large Language Model (LLM) applications and inference on Amazon EKS. Discover how to deploy and manage production-grade LLM workloads. Through hands-on labs, you'll explore how to leverage Amazon EKS along with AWS services and open-source tools to create robust LLM solutions. The workshop environment provides all the necessary infrastructure and tools, allowing you to focus on learning and implementation.
-Amazon Elastic Kubernetes Service (Amazon EKS)
-Containers
-Generative AI
-English, português, 한국어, 日本語
-2 hours
-400 - Expert
 Load 200 more
 Foundational workshops
+Getting started with Quick Automate
+Amazon Quick Suite
+Generative AI
+English
+2 hours
+100 - Foundational
 Building AI Agents with Strands SDK: From Simple Loops to Multi-Agent Swarms
 Amazon Bedrock AgentCore
 Amazon Bedrock
 Machine Learning (ML/AI)
 English, español, português
 2 hours
-100 - Foundational
-IAM Core Workshop (Formerly: IAM Immersion Day)
-AWS Identity & Access Management (IAM)
-Security, Identity, and Compliance
-English, 한국어, 日本語
-6 hours
 100 - Foundational
 Container Foundations on AWS
 Amazon Elastic Container Registry (Amazon ECR)
@@ -132,12 +131,12 @@ Builder Experience
 English, 日本語
 8 hours
 100 - Foundational
-Foundational Security, Identity, and Governance Workshop
-AWS Control Tower
-AWS Identity & Access Management (IAM)
-AWS Security Hub
+AWS 101 - NoSQL Databases
+Amazon DynamoDB
+Amazon DocumentDB (with MongoDB compatibility)
+Amazon ElastiCache
 English
-8 hours
+2 hours
 100 - Foundational
 Start
 FAQs
