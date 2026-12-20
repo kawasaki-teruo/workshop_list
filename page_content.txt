@@ -6,7 +6,7 @@ Workshops
 Workshops
 Accelerate your AWS journey through hands-on workshops crafted by AWS experts to gain practical experience and solve real business challenges.
 How it works
-Find workshops (210)
+Find workshops (214)
 Sort by
 Newest
 Level
@@ -21,77 +21,14 @@ Duration
 All durations
 Access
 All access types
-Dive Deep into AWS Ops Agent (formerly DevOps Agent)
-Learn how AWS Ops Agent resolves and proactively prevents incidents, continuously improving reliability/performance of your application. Reduce MTTR, automate root cause analysis, and implement proactive improvements to AWS infrastructure and observability. Features modular format allowing participants to choose relevant modules for their specific needs. To fix transient deployment failures: Login with ops role →CloudFormation →Update workshop-team-stack →Wait 30min →Revalidate deployment.
-AWS DevOps Agent
-Cloud Operations
-English
-3 hours
-300 - Advanced
-AWS Transform for VMware Migrations
-In this workshop, you will gain hands-on experience with AWS Transform capabilities to perform Assessment and Discovery of your on-premises environment and create a Total Cost of Ownership (TCO) analysis to build a compelling business case for cloud adoption. You will also learn how to quickly migrate applications running on VMware environments to AWS — leveraging the power of Agentic AI tools, note this workshop does not support self-paced, only AWS-lead events by using Workshop Studio.
-Amazon Elastic Compute Cloud (Amazon EC2)
-AWS Application Migration Service
-AWS Transform
-English
-3 hours
-300 - Advanced
-AWS Quick Administration Workshop
-Welcome to the AWS Quick Administration Workshop. This hands-on workshop guides you through building a well-governed, enterprise-ready AWS Quick deployment using practical business scenarios.
-Amazon Quick Suite
-Business Applications
-Generative AI
-English, 한국어, 简体中文
-8 hours
-400 - Expert
-Add Web Search to Your AI Agents on AWS
-Learn how to add web search to AI agents and applications on AWS, with retrieval that stays inside AWS. Compare three paths: the AgentCore Gateway Web Search and Web Answer connectors (over MCP), the Bedrock built-in web search tool, and the AgentCore Web Search API called directly from your code. Build agents with the Strands Agents SDK, LangChain or raw tool calling, connect Claude Code and Codex, and apply advanced techniques that keep agentic search accurate, cited and within budget.
-Amazon Bedrock AgentCore
-Amazon Bedrock
-Machine Learning (ML/AI)
-English
-4 hours
-300 - Advanced
-Kiro Crew: The Autonomous Developer Workflow
-Kiro Crew is an open-source AI agent workspace that runs on your own hardware and keeps working between conversations. In this hands-on workshop you'll learn its workflow engine, define and teach your own agents, and compose a team of specialized agents. You'll give them persistent knowledge and memory, then schedule jobs that run overnight and brief you before your day starts. You leave with a working Kiro Crew setup you'll actually use for daily development.
-Kiro
-Builder Experience
-Open Source Software (OSS)
-English
-3 hours
-300 - Advanced
-One Observability Workshop
-This workshop is aimed at providing an hands-on experience for you on the wide variety of toolsets AWS offers to setup monitoring and observability on your applications.
-Amazon CloudWatch
-Amazon Managed Service for Prometheus (AMP)
-AWS X-Ray
-English, 한국어, 日本語
-3 hours
-300 - Advanced
-SageMaker HyperPod EKS for AWS Hosted Events
-SageMaker HyperPod removes the undifferentiated heavy lifting involved in building and optimizing machine learning (ML) infrastructure for training foundation models (FMs), reducing training time by up to 40%. In this builders’ session, learn how to pre-train a large language model (LLM) using Slurm on SageMaker HyperPod. Explore the model pre-training workflow from start to finish, including setting up clusters, troubleshooting convergence issues, and running distributed training.
+Agentic Fraud Detection
+Build the offline optimization layer for payment fraud detection. Ingest 24M transactions into Apache Iceberg, construct a Neptune knowledge graph revealing fraud rings, and train a unified XGBoost ensemble combining transaction foundation model embeddings, GNN graph embeddings, and traditional features. Deploy AI agents on Amazon Bedrock AgentCore that autonomously investigate patterns, score customers with explainable predictions, and generate detection rules — compressing weeks into minutes.
 Amazon SageMaker
-Amazon FSx for Lustre
-Amazon Elastic Compute Cloud (Amazon EC2)
+Amazon Bedrock AgentCore
+Amazon Neptune
 English
-2 hours
-300 - Advanced
-AI for ECS Ops
-Accelerate your cloud development journey with this hands-on builder session demonstrating how to leverage Model Context Protocol (MCP) servers, Kiro CLI, and AI assistance on AWS. Participate live as we showcase how AI can dramatically speed up your PoC development, MVP creation, production infrastructure deployment, and migration of existing workloads using Amazon ECS.
-Amazon Elastic Container Registry (Amazon ECR)
-Amazon Elastic Container Service (Amazon ECS)
-Kiro
-English
-2 hours
-300 - Advanced
-Aurora MySQL Deep Dive Workshop
-This workshop covers all essential concepts required to appropriately set up your databases on Aurora MySQL. Some of the important sessions include testing Aurora Failovers, RDS Proxy, Deep dive into Aurora monitoring and setting up disaster recovery with Aurora Global Databases. This workshop was previously named Aurora MySQL Immersion Day.
-Amazon Aurora
-AWS Lambda
-Databases
-English, 한국어, 日本語
 4 hours
-300 - Advanced
+400 - Expert
 Free AWS environment available
 Request free sandbox environment
 AWS Quick for Energy & Utilities
@@ -102,21 +39,72 @@ Energy
 English
 3 hours
 200 - Intermediate
-Load 200 more
-Foundational workshops
-Getting started with Quick Automate
-Amazon Quick Suite
+Amazon EKS Workshop
+This is the Amazon Elastic Kubernetes Service workshop as hosted on eksworkshop.com. This workshop covers a breadth of content related to EKS and some related technologies and is designed to cater for customers of a variety of skill and experience levels.
+Amazon Elastic Kubernetes Service (Amazon EKS)
+Amazon Elastic Container Registry (Amazon ECR)
+Containers
+English, 日本語
+4 hours
+200 - Intermediate
+Amazon MSK Connect
+Amazon MSK Connect lab is a Lab designed to gain hands-on experience with running popular open-source connectors on a serverless infrastructure, created and managed by Amazon MSK Connect. Learn how to replicate data for synchronization use-cases and more through data streams managed by Amazon MSK.
+Amazon Managed Streaming for Apache Kafka (Amazon MSK)
+Amazon Relational Database Service (Amazon RDS)
+Amazon Simple Storage Service (Amazon S3)
+English
+2 hours
+300 - Advanced
+Building Modern Web Applications on AWS Serverless
+In this session, discover how to build full-stack web applications entirely on AWS serverless services - from API endpoints and business logic to data persistence and authentication. Explore how serverless simplifies common web framework patterns while delivering built-in high availability and pay-per-use economics. Whether you're migrating an existing web app or starting from scratch, you'll leave with practical blueprints for production-ready serverless web development.
+Amazon Aurora DSQL
+Amazon API Gateway
+Amazon CloudFront
+English
+3 hours
+400 - Expert
+Fine-tune NVIDIA Nemotron 3 model on Amazon SageMaker AI serverless Model Customization
+In this hands-on workshop, you will learn how to fine-tune NVIDIA's Nemotron 3 models using Amazon SageMaker AI's serverless model customization capabilities and SageMaker Training jobs. Starting from a pre-trained Nemotron Nano foundation model, you will prepare a domain-specific dataset, execute a supervised fine-tuning (SFT) job, evaluate model improvements, and deploy the customized model for inference all without managing any training infrastructure.
+Amazon Bedrock
+Amazon SageMaker
 Generative AI
 English
 2 hours
-100 - Foundational
-Building AI Agents with Strands SDK: From Simple Loops to Multi-Agent Swarms
+300 - Advanced
+Amazon MQ Workshop For RabbitMQ
+An introduction to Amazon MQ for RabbitMQ concepts and deep dive into deployment model, failover and cloudwatch monitoring of RabbitMQ broker.
+Amazon MQ
+Migration & Transfer
+Serverless
+English
+2 hours
+300 - Advanced
+Multi-Agent Backtesting for Quant Developers by Bedrock AgentCore and Strands Agent SDK
+This workshop deploys multiple specialized agents, developed by Strands Agent SDK, deployed to Bedrock AgentCore, to transform trading ideas into backtested strategies from days to minutes: 1, Strategy Generator Agent - on Agentcore Runtime 2, Market Data Tool - Fetches market data on Agentcore Gateway 3, Backtest Tool - Backtests in Code Interpreter 4, Results Summary Agent - on Agentcore Runtime 5, Quant Agent to orchestrate the tools and agents above using Strands Agent SDK
 Amazon Bedrock AgentCore
 Amazon Bedrock
-Machine Learning (ML/AI)
-English, español, português
-2 hours
-100 - Foundational
+Financial Services
+English, 简体中文, 繁體中文
+3 hours
+300 - Advanced
+Amazon Connect AI Agents
+Build action-oriented customer experiences with Amazon Connect AI Agents. Configure Orchestration AI Agents that invoke tools via MCP to automate interactions. Two tracks: Self-Service (voice/chat automation with escalation) and Agent Assistance (real-time recommendations, note-taking). Covers knowledge bases, AgentCore Gateway, contact flows, Cases AI, Customer Profiles, and Email AI capabilities.
+Amazon Connect
+Amazon Q
+Contact Center
+English, español, 日本語, 한국어
+3 hours
+300 - Advanced
+AWS Transform for Migrations
+In this workshop, you will gain hands-on experience with AWS Transform capabilities to perform Assessment and Discovery of your on-premises environment and create a Total Cost of Ownership (TCO) analysis to build a compelling business case for cloud adoption. You will also learn how to quickly migrate applications running on VMware environments to AWS — leveraging the power of Agentic AI tools, note this workshop does not support self-paced, only AWS-lead events by using Workshop Studio.
+Amazon Elastic Compute Cloud (Amazon EC2)
+AWS Application Migration Service
+AWS Transform
+English
+3 hours
+300 - Advanced
+Load 204 more
+Foundational workshops
 Container Foundations on AWS
 Amazon Elastic Container Registry (Amazon ECR)
 Amazon Elastic Container Service (Amazon ECS)
@@ -131,12 +119,25 @@ Builder Experience
 English, 日本語
 8 hours
 100 - Foundational
+Storytelling based AI-powered insights and automation using AWS Quick
+Amazon Quick Suite
+Analytics
+Generative AI
+English, 한국어
+3 hours
+100 - Foundational
 AWS 101 - NoSQL Databases
 Amazon DynamoDB
 Amazon DocumentDB (with MongoDB compatibility)
 Amazon ElastiCache
 English
 2 hours
+100 - Foundational
+IAM Core Workshop (Formerly: IAM Immersion Day)
+AWS Identity & Access Management (IAM)
+Security, Identity, and Compliance
+English, 한국어, 日本語
+6 hours
 100 - Foundational
 Start
 FAQs
