@@ -28,6 +28,8 @@ https://builder.aws.com/build
 https://builder.aws.com/
 https://builder.aws.com/build
 https://builder.aws.com/faq#workshops
+https://catalog.us-east-1.prod.workshops.aws/workshops/083b80d7-5a90-402b-9bb4-19fb53092808
+https://catalog.us-east-1.prod.workshops.aws/workshops/31676d37-bbe9-4992-9cd1-ceae13c5116c
 https://catalog.us-east-1.prod.workshops.aws/workshops/027b661c-4083-431d-8357-147bee42e867
 https://catalog.us-east-1.prod.workshops.aws/workshops/18d0858d-b17f-4275-9150-8fd940f0b2d5
 https://catalog.us-east-1.prod.workshops.aws/workshops/39146514-f6d5-41cb-86ef-359f9d2f7265
@@ -36,13 +38,11 @@ https://catalog.us-east-1.prod.workshops.aws/workshops/db5d015b-544e-4243-b398-e
 https://catalog.us-east-1.prod.workshops.aws/workshops/59ccb7c5-8113-44b1-bec7-6cded3e1e0ad
 https://catalog.us-east-1.prod.workshops.aws/workshops/88db3818-a8bb-4f5c-acf9-e57fa7a129b6
 https://catalog.us-east-1.prod.workshops.aws/workshops/dcf31eb4-6479-48ed-acc5-e58fe1f53656
-https://catalog.us-east-1.prod.workshops.aws/workshops/9657f1e6-9357-4d9f-8733-d334ebec0aab
-https://catalog.us-east-1.prod.workshops.aws/workshops/97a3b199-9414-434d-9f8b-3fe8a82ab10c
-https://catalog.us-east-1.prod.workshops.aws/workshops/70fba2e9-9ef1-4c3f-97df-d9afac1182d4
-https://catalog.us-east-1.prod.workshops.aws/workshops/18b3622c-5d4c-45c9-9834-6a7091109072
-https://catalog.us-east-1.prod.workshops.aws/workshops/083b80d7-5a90-402b-9bb4-19fb53092808
 https://catalog.us-east-1.prod.workshops.aws/workshops/0326bf7e-f586-408b-a509-0b17c27aa5d9
+https://catalog.us-east-1.prod.workshops.aws/workshops/083b80d7-5a90-402b-9bb4-19fb53092808
+https://catalog.us-east-1.prod.workshops.aws/workshops/047883b0-0958-410c-bc70-1071f1fb3f52
 https://catalog.us-east-1.prod.workshops.aws/workshops/31ddd26e-91ae-4ec4-a96a-dec96302b306
+https://catalog.us-east-1.prod.workshops.aws/workshops/18b3622c-5d4c-45c9-9834-6a7091109072
 https://builder.aws.com/start
 https://builder.aws.com/faq
 https://builder.aws.com/support

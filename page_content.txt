@@ -21,6 +21,24 @@ Duration
 All durations
 Access
 All access types
+Free AWS environment available
+Request free sandbox environment
+Building AI Agents with Strands SDK: From Simple Loops to Multi-Agent Swarms
+Build a production-ready customer service AI agent step by step with the open-source Strands Agents SDK, then take it to production on Amazon Bedrock AgentCore. Seven hands-on modules, one new capability each.
+Amazon Bedrock AgentCore
+Amazon Bedrock
+Machine Learning (ML/AI)
+English, español, português
+2 hours
+100 - Foundational
+One Observability Workshop
+This workshop is aimed at providing an hands-on experience for you on the wide variety of toolsets AWS offers to setup monitoring and observability on your applications.
+Amazon CloudWatch
+Amazon Managed Service for Prometheus (AMP)
+AWS X-Ray
+English, 한국어, 日本語
+3 hours
+300 - Advanced
 Agentic Fraud Detection
 Build the offline optimization layer for payment fraud detection. Ingest 24M transactions into Apache Iceberg, construct a Neptune knowledge graph revealing fraud rings, and train a unified XGBoost ensemble combining transaction foundation model embeddings, GNN graph embeddings, and traditional features. Deploy AI agents on Amazon Bedrock AgentCore that autonomously investigate patterns, score customers with explainable predictions, and generate detection rules — compressing weeks into minutes.
 Amazon SageMaker
@@ -87,44 +105,27 @@ Financial Services
 English, 简体中文, 繁體中文
 3 hours
 300 - Advanced
-Amazon Connect AI Agents
-Build action-oriented customer experiences with Amazon Connect AI Agents. Configure Orchestration AI Agents that invoke tools via MCP to automate interactions. Two tracks: Self-Service (voice/chat automation with escalation) and Agent Assistance (real-time recommendations, note-taking). Covers knowledge bases, AgentCore Gateway, contact flows, Cases AI, Customer Profiles, and Email AI capabilities.
-Amazon Connect
-Amazon Q
-Contact Center
-English, español, 日本語, 한국어
-3 hours
-300 - Advanced
-AWS Transform for Migrations
-In this workshop, you will gain hands-on experience with AWS Transform capabilities to perform Assessment and Discovery of your on-premises environment and create a Total Cost of Ownership (TCO) analysis to build a compelling business case for cloud adoption. You will also learn how to quickly migrate applications running on VMware environments to AWS — leveraging the power of Agentic AI tools, note this workshop does not support self-paced, only AWS-lead events by using Workshop Studio.
-Amazon Elastic Compute Cloud (Amazon EC2)
-AWS Application Migration Service
-AWS Transform
-English
-3 hours
-300 - Advanced
 Load 204 more
 Foundational workshops
-Container Foundations on AWS
-Amazon Elastic Container Registry (Amazon ECR)
-Amazon Elastic Container Service (Amazon ECS)
-Amazon Elastic Kubernetes Service (Amazon EKS)
-English
-2 hours
-100 - Foundational
-AWS CloudFormation Workshop
-AWS CloudFormation
-Management & Governance
-Builder Experience
-English, 日本語
-8 hours
-100 - Foundational
 Storytelling based AI-powered insights and automation using AWS Quick
 Amazon Quick Suite
 Analytics
 Generative AI
 English, 한국어
 3 hours
+100 - Foundational
+IAM Core Workshop (Formerly: IAM Immersion Day)
+AWS Identity & Access Management (IAM)
+Security, Identity, and Compliance
+English, 한국어, 日本語
+6 hours
+100 - Foundational
+Research Computing Workshop
+Amazon Elastic Container Service (Amazon ECS)
+Amazon Elastic Kubernetes Service (Amazon EKS)
+Amazon SageMaker
+English
+6 hours
 100 - Foundational
 AWS 101 - NoSQL Databases
 Amazon DynamoDB
@@ -133,11 +134,12 @@ Amazon ElastiCache
 English
 2 hours
 100 - Foundational
-IAM Core Workshop (Formerly: IAM Immersion Day)
-AWS Identity & Access Management (IAM)
-Security, Identity, and Compliance
-English, 한국어, 日本語
-6 hours
+Building AI Agents with Strands SDK: From Simple Loops to Multi-Agent Swarms
+Amazon Bedrock AgentCore
+Amazon Bedrock
+Machine Learning (ML/AI)
+English, español, português
+2 hours
 100 - Foundational
 Start
 FAQs
