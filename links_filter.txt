@@ -29,7 +29,6 @@ https://builder.aws.com/terms
 https://builder.aws.com/wishlist
 https://catalog.us-east-1.prod.workshops.aws/workshops/027b661c-4083-431d-8357-147bee42e867
 https://catalog.us-east-1.prod.workshops.aws/workshops/0326bf7e-f586-408b-a509-0b17c27aa5d9
-https://catalog.us-east-1.prod.workshops.aws/workshops/047883b0-0958-410c-bc70-1071f1fb3f52
 https://catalog.us-east-1.prod.workshops.aws/workshops/083b80d7-5a90-402b-9bb4-19fb53092808
 https://catalog.us-east-1.prod.workshops.aws/workshops/18b3622c-5d4c-45c9-9834-6a7091109072
 https://catalog.us-east-1.prod.workshops.aws/workshops/18d0858d-b17f-4275-9150-8fd940f0b2d5
@@ -39,6 +38,7 @@ https://catalog.us-east-1.prod.workshops.aws/workshops/31ddd26e-91ae-4ec4-a96a-d
 https://catalog.us-east-1.prod.workshops.aws/workshops/39146514-f6d5-41cb-86ef-359f9d2f7265
 https://catalog.us-east-1.prod.workshops.aws/workshops/59ccb7c5-8113-44b1-bec7-6cded3e1e0ad
 https://catalog.us-east-1.prod.workshops.aws/workshops/88db3818-a8bb-4f5c-acf9-e57fa7a129b6
+https://catalog.us-east-1.prod.workshops.aws/workshops/c770f35f-90a9-4e02-8985-4ef912bddb77
 https://catalog.us-east-1.prod.workshops.aws/workshops/db5d015b-544e-4243-b398-e54e8ef6d393
-https://catalog.us-east-1.prod.workshops.aws/workshops/dcf31eb4-6479-48ed-acc5-e58fe1f53656
+https://catalog.workshops.aws/workshops/904d70ab-f747-4b2e-ac6d-88dfd09a03a4
 https://pulse.aws/application/ZRPLWLL6?p=0
